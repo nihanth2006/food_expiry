@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "ShelfSense AI"
+version = "1.0.0"
+id = "artifacts/shelfsense"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 19735
+
+[services.development]
+run = "pnpm --filter @workspace/shelfsense run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/shelfsense", "run", "build" ]
+publicDir = "artifacts/shelfsense/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19735"
+BASE_PATH = "/"

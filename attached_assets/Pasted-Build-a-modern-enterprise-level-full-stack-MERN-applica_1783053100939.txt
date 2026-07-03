@@ -1,0 +1,360 @@
+Build a modern, enterprise-level full-stack MERN application called "ShelfSense AI".
+
+Project Purpose:
+ShelfSense AI is a food inventory and expiry management platform designed for supermarkets, warehouses, restaurants, food manufacturers, and food distributors. The goal is to reduce food waste, improve food safety, and help businesses sell products before they expire using FEFO (First Expired First Out).
+
+Theme:
+Professional SaaS dashboard similar to Microsoft, SAP, Oracle, or Zoho.
+
+Primary Color:
+#2E7D32 (Green)
+
+Secondary:
+#1565C0 (Blue)
+
+Accent:
+#FF9800 (Orange)
+
+Use Tailwind CSS with a clean, minimal enterprise UI.
+
+==================================
+AUTHENTICATION
+==================================
+
+- Login
+- Register
+- Forgot Password
+- JWT Authentication
+- Role Based Access
+
+Roles:
+- Admin
+- Inventory Manager
+
+==================================
+DASHBOARD
+==================================
+
+Create a beautiful analytics dashboard showing:
+
+- Total Products
+- Total Inventory Value
+- Products Expiring Today
+- Products Expiring in 3 Days
+- Expired Products
+- Estimated Waste Cost
+- Safe Inventory Percentage
+- Monthly Waste Trend
+- Category Wise Inventory
+- Recent Alerts
+
+Charts:
+- Bar Chart
+- Pie Chart
+- Line Chart
+
+==================================
+INVENTORY MANAGEMENT
+==================================
+
+Allow users to:
+
+Add Product
+
+Fields:
+
+Product Name
+Category
+Brand
+Batch Number
+Quantity
+Price
+Purchase Date
+Manufacture Date
+Expiry Date
+Storage Location
+Supplier Name
+
+Functions:
+
+Create
+Edit
+Delete
+Search
+Filter
+Sort
+Pagination
+
+==================================
+SMART EXPIRY ENGINE
+==================================
+
+Automatically calculate:
+
+Days Remaining
+
+Priority
+
+Safe
+
+Warning
+
+Critical
+
+Expired
+
+Logic:
+
+30+ Days → Green
+
+7–30 Days → Yellow
+
+0–7 Days → Orange
+
+Expired → Red
+
+==================================
+FEFO RECOMMENDATION
+==================================
+
+Automatically recommend products that should be sold first.
+
+Display:
+
+Sell First
+
+Medium Priority
+
+Low Priority
+
+==================================
+ALERT CENTER
+==================================
+
+Generate alerts automatically:
+
+Products Expiring Tomorrow
+
+Expired Products
+
+Low Stock
+
+Critical Stock
+
+==================================
+ANALYTICS
+==================================
+
+Create charts for:
+
+Most Expiring Products
+
+Inventory Value
+
+Waste Cost
+
+Category Distribution
+
+Monthly Expiry Trend
+
+==================================
+REPORTS
+==================================
+
+Generate:
+
+PDF Report
+
+Excel Report
+
+Inventory Report
+
+Expiry Report
+
+Waste Report
+
+==================================
+SEARCH
+==================================
+
+Global Search
+
+Search by
+
+Product
+
+Batch Number
+
+Category
+
+Supplier
+
+==================================
+SETTINGS
+==================================
+
+Profile
+
+Change Password
+
+Dark Mode
+
+Notification Settings
+
+==================================
+BACKEND
+==================================
+
+Node.js
+
+Express.js
+
+MongoDB
+
+Mongoose
+
+JWT Authentication
+
+bcrypt
+
+REST APIs
+
+Folder Structure:
+
+controllers/
+
+models/
+
+routes/
+
+middleware/
+
+config/
+
+utils/
+
+==================================
+DATABASE COLLECTIONS
+==================================
+
+Users
+
+Products
+
+Inventory
+
+Alerts
+
+Reports
+
+==================================
+API ENDPOINTS
+==================================
+
+POST /login
+
+POST /register
+
+GET /dashboard
+
+GET /inventory
+
+POST /inventory
+
+PUT /inventory/:id
+
+DELETE /inventory/:id
+
+GET /alerts
+
+GET /analytics
+
+POST /reports
+
+==================================
+UI
+==================================
+
+Professional admin dashboard
+
+Responsive
+
+Sidebar Navigation
+
+Top Navbar
+
+Cards
+
+Tables
+
+Charts
+
+Animations
+
+Loading Skeletons
+
+Toast Notifications
+
+Modal Forms
+
+Pagination
+
+==================================
+EXTRA FEATURES
+==================================
+
+Export Data
+
+CSV Download
+
+Image Upload
+
+Barcode Field
+
+QR Code Generation for Batch Numbers
+
+Activity Logs
+
+Responsive Mobile Layout
+
+==================================
+PROJECT STRUCTURE
+==================================
+
+client/
+
+src/
+
+components/
+
+pages/
+
+layouts/
+
+hooks/
+
+services/
+
+context/
+
+assets/
+
+server/
+
+controllers/
+
+models/
+
+routes/
+
+middleware/
+
+config/
+
+server.js
+
+==================================
+GOAL
+==================================
+
+The application should look like a production-ready enterprise software used by food manufacturing companies. The UI must be modern, clean, fast, and suitable for demonstrating in technical interviews.

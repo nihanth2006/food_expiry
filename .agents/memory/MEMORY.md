@@ -1,0 +1,1 @@
+- [ShelfSense AI project](shelfsense-project.md) — JWT auth in localStorage, priority computed at query time, alerts auto-generated on GET, body schemas must be entity-shaped to avoid TS2308.
